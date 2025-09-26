@@ -1,0 +1,14 @@
+C:\Users\zoman\source\repos\Функции\bin\Debug\net8.0\Функции.exe
+C:\Users\zoman\source\repos\Функции\bin\Debug\net8.0\Функции.deps.json
+C:\Users\zoman\source\repos\Функции\bin\Debug\net8.0\Функции.runtimeconfig.json
+C:\Users\zoman\source\repos\Функции\bin\Debug\net8.0\Функции.dll
+C:\Users\zoman\source\repos\Функции\bin\Debug\net8.0\Функции.pdb
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.AssemblyInfoInputs.cache
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.AssemblyInfo.cs
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.csproj.CoreCompileInputs.cache
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.dll
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\refint\Функции.dll
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.pdb
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\Функции.genruntimeconfig.cache
+C:\Users\zoman\source\repos\Функции\obj\Debug\net8.0\ref\Функции.dll
